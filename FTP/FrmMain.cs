@@ -216,7 +216,8 @@ namespace FTP
                     }
 
                     RefreshFileList();
-                };
+                }
+                ;
             }
             catch (Exception ex)
             {

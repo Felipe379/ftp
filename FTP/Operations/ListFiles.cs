@@ -86,10 +86,11 @@ namespace FTP.Operations
 
             var date = $"{token.Groups["month"]} {token.Groups["day"]} {token.Groups["timeyear"]}";
 
-            if (DateTime.TryParseExact($"{date} {DateTime.Now.Year}", "MMM dd HH:mm yyyy", CultureInfo.InvariantCulture, DateTimeStyles.AllowWhiteSpaces, out DateTime result))
-                fileDetail.ModifiedDate = result;
+            var now = DateTime.Now;
+            if (DateTime.TryParseExact($"{date} {now.Year}", "MMM d HH:mm yyyy", CultureInfo.InvariantCulture, DateTimeStyles.AllowWhiteSpaces, out DateTime result))
+                fileDetail.ModifiedDate = result > now.AddDays(1) ? result.AddYears(-1) : result;
             else
-                fileDetail.ModifiedDate = DateTime.ParseExact(date, "MMM dd yyyy", CultureInfo.InvariantCulture, DateTimeStyles.AllowWhiteSpaces);
+                fileDetail.ModifiedDate = DateTime.ParseExact(date, "MMM d yyyy", CultureInfo.InvariantCulture, DateTimeStyles.AllowWhiteSpaces);
 
             fileDetail.Name = token.Groups["filename"].ToString();
 

@@ -1,0 +1,33 @@
+root = true
+
+[*]
+end_of_line = crlf
+
+[*.{cs,csproj,props,resx}]
+charset = utf-8-bom
+indent_style = space
+indent_size = 4
+trim_trailing_whitespace = true
+
+[*.{csproj,props,resx}]
+indent_size = 2
+
+[*.sln]
+charset = utf-8-bom
+indent_style = tab
+
+[*.json]
+charset = utf-8
+indent_style = space
+indent_size = 2
+trim_trailing_whitespace = true
+
+[*.cs]
+csharp_style_namespace_declarations = block_scoped:suggestion
+dotnet_style_namespace_match_folder = true:suggestion
+dotnet_sort_system_directives_first = true
+csharp_new_line_before_open_brace = all
+
+[*.Designer.cs]
+generated_code = true
+trim_trailing_whitespace = false

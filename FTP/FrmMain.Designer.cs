@@ -339,7 +339,7 @@
             this.lbl_Total.TabIndex = 19;
             this.lbl_Total.Text = "lbl_Total";
             // 
-            // Form1
+            // FrmMain
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
@@ -365,7 +365,7 @@
             this.Controls.Add(this.groupBox1);
             this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedSingle;
             this.MaximizeBox = false;
-            this.Name = "Form1";
+            this.Name = "FrmMain";
             this.Text = "FTP App";
             this.groupBox1.ResumeLayout(false);
             this.groupBox1.PerformLayout();
